@@ -1,0 +1,40 @@
+All relevant tables for the database, no particular order.
+
+#### Budget Period
+An individual period of time with a start and end date and a target budget to fit all variable-cost expenses within.
+
+#### Recurring Budget Period
+A recurring period of time (i.e. 1 week, 2 weeks, 15 days, 1 month) with a target budget to fit all variable-cost expenses within during the period.
+
+#### Cash Inflow
+An instance of cash coming into the account where the budget is established on.
+
+#### Recurring Cash Inflow
+A recurring instance of cash coming into the account where the budget is established on.  
+I.e. Paycheque, pension collection, etc.
+
+#### Expense Type
+A type of expense to be generalized and defined by a word or two.  
+I.e. Groceries, gas, utility bill
+
+#### Expense Payment
+An instance of a particular expense being paid. This can be a recurring fixed expense payment or variable one-time payment.  
+I.e. Grocery purchase, February rent payment, alcohol purchase
+
+#### Recurring Expense Payment
+A recurring instance of cash coming out of the account where the budget is established on.
+I.e. Monthly rent, insurance bill, phone bill
+
+#### Savings Contribution
+A contribution to the savings account from the account where the budget is established on.
+I.e. $250 transfer to savings
+
+#### Recurring Savings Contribution
+An automatic contribution to savings for a defined period of time.
+I.e. $100 transferred from chequing to savings every paycheque
+
+#### Budget Account
+The account where the entire budget is based off of for an individual, or set of users.
+
+#### Budget User
+An individual account that is associated with a budget account belonging to one particular user.
