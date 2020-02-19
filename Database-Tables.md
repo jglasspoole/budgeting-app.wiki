@@ -35,10 +35,10 @@ A bank account associated with a budget account.
 
 ##### Bank Account Table Fields
 - Id BIGINT
-- Budget_Account_Id BIGINT
-- Bank_Account_Type SMALLINT
+- Budget_Account_Id BIGINT (FK)
+- Bank_Account_Type SMALLINT ''Just a hardcoded enum for now (chequing/savings)
 - Current_Balance DECIMAL(10,2) ''whatever cash is best represented in
-- Currency VARCHAR 
+- Currency VARCHAR ''Potentially FK this
 - Interest_Rate FLOAT/DECIMAL
 - Bank_Account_Name VARCHAR
 - Default_Payment_Option BOOL
@@ -50,7 +50,7 @@ A credit card associated with a budget account.
 
 ##### Credit Card Table Fields
 - Id BIGINT
-- Budget_Account_Id BIGINT
+- Budget_Account_Id BIGINT (FK)
 - Current_Balance DECIMAL(10,2) ''whatever cash is best represented in
 - Currency VARCHAR 
 - Interest_Rate FLOAT/DECIMAL
