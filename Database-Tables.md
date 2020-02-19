@@ -36,5 +36,8 @@ I.e. $100 transferred from chequing to savings every paycheque
 #### Budget Account
 The account where the entire budget is based off of for an individual, or set of users.
 
+#### Budget Account Association
+The association of a user to a particular budget account. Allows for multiple users to connect to the same account and one user to connect to multiple budgets
+
 #### Budget User
 An individual account that is associated with a budget account belonging to one particular user.
