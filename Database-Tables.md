@@ -26,12 +26,24 @@ The association of a user to a particular budget account. Allows for multiple us
 
 ##### User Budget Association Table Fields
 - User_Id BIGINT (FK)
-- Budget_Id BIGINT (FK)
+- Budget_Account_Id BIGINT (FK)
 - Create_Date DATE
 - Status INT
 
-#### Bank Account
+### Bank Account
 A bank account associated with a budget account.
+
+##### Bank Account Table Fields
+- Id BIGINT
+- Budget_Account_Id BIGINT
+- Bank_Account_Type SMALLINT
+- Current_Balance DECIMAL(10,2) ''whatever cash is best represented in
+- Currency VARCHAR 
+- Interest_Rate FLOAT/DECIMAL
+- Bank_Account_Name VARCHAR
+- Default_Payment_Option BOOL
+- Create_Date DATE
+- Status INT
 
 #### Credit Card
 A credit card associated with a budget account.
