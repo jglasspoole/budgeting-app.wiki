@@ -1,6 +1,6 @@
-All relevant tables for the database, no particular order.
+All relevant tables for the database.
 
-#### Budget Account
+### Budget Account
 The account where the entire budget is based off of for an individual, or set of users.  
 
 ##### Budget Account Table Fields
@@ -8,7 +8,7 @@ The account where the entire budget is based off of for an individual, or set of
 - Create_Date DATE
 - Status INT
 
-#### User Account
+### User Account
 An individual account that is associated with a budget account belonging to one particular user.
 
 ##### User Account Table Fields
@@ -21,7 +21,7 @@ An individual account that is associated with a budget account belonging to one 
 - Create_Date DATE
 - Status INT
 
-#### User Budget Association
+### User Budget Association
 The association of a user to a particular budget account. Allows for multiple users to connect to the same account and one user to connect to multiple budgets
 
 ##### User Budget Association Table Fields
