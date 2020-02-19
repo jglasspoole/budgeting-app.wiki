@@ -1,13 +1,34 @@
 All relevant tables for the database, no particular order.
 
 #### Budget Account
-The account where the entire budget is based off of for an individual, or set of users.
+The account where the entire budget is based off of for an individual, or set of users.  
+
+##### Budget Account Table Fields
+- Id BIGINT
+- Create_Date DATE
+- Status INT
+
+#### User Account
+An individual account that is associated with a budget account belonging to one particular user.
+
+##### User Account Table Fields
+- ID BIGINT
+- First_Name VARCHAR
+- Last_Name VARCHAR
+- Email VARCHAR
+- Date_Of_Birth VARCHAR
+- Gender VARCHAR
+- Create_Date DATE
+- Status INT
 
 #### User Budget Association
 The association of a user to a particular budget account. Allows for multiple users to connect to the same account and one user to connect to multiple budgets
 
-#### User Account
-An individual account that is associated with a budget account belonging to one particular user.
+##### User Budget Association Table Fields
+- User_Id BIGINT (FK)
+- Budget_Id BIGINT (FK)
+- Create_Date DATE
+- Status INT
 
 #### Bank Account
 A bank account associated with a budget account.
