@@ -63,11 +63,47 @@ A credit card associated with a budget account.
 - Create_Date DATE
 - Status INT
 
-### Budget Period
-An individual period of time with a start and end date and a target budget to fit all variable-cost expenses within.
+### Period Length Type
+A defined period of time.   
+I.e. Daily, Weekly, 1st to 15th & 16th to 30th of a month, a month, a year, etc.
 
-### Recurring Budget Period
-A recurring period of time (i.e. 1 week, 2 weeks, 15 days, 1 month) with a target budget to fit all variable-cost expenses within during the period.
+### Budget Period
+An individual period of time with a start and end date and a target budget to fit all fixed or variable-cost expenses within, and save the rest.
+
+##### Budget Period Table Fields
+- Id BIGINT
+- Budget_Account_Id BIGINT (FK)
+- Period_Length_Type (FK)
+- Period_Start_Date DATE
+- Period_End_Date DATE
+- Total_Expense_Target DECIMAL(10,2)
+- Variable_Expense_Target DECIMAL(10,2)
+- Debt_Payment_Target DECIMAL(10,2)
+- Debt_Payment_Percent_Target FLOAT
+- Savings_Contribution_Target DECIMAL(10,2)
+- Savings_Contribution_Percent_Target FLOAT
+- Expense_Type SMALLINT (total amortized expenses, variable expenses only, both)
+- Savings_Type SMALLINT (debt pay, savings contributions, both)
+- Create_Date DATE
+- Status INT
+
+### Budgeting Settings
+Account settings to specify a recurring period of time (i.e. 1 week, 2 weeks, 15 days, 1 month) with a target budget to fit  expenses and manage savings goals within during the period.
+
+##### Budget Period Table Fields
+- Id BIGINT
+- Budget_Account_Id BIGINT (FK)
+- Period_Length_Type (FK)
+- Total_Expense_Target DECIMAL(10,2)
+- Variable_Expense_Target DECIMAL(10,2)
+- Debt_Payment_Target DECIMAL(10,2)
+- Debt_Payment_Percent_Target FLOAT
+- Savings_Contribution_Target DECIMAL(10,2)
+- Savings_Contribution_Percent_Target FLOAT
+- Expense_Type SMALLINT (total amortized expenses, variable expenses only, both)
+- Savings_Type SMALLINT (debt pay, savings contributions, both)
+- Create_Date DATE
+- Status INT
 
 ### Cash Inflow
 An instance of cash coming into the account where the budget is established on.
