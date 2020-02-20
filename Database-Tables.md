@@ -42,6 +42,8 @@ A bank account associated with a budget account.
 - Interest_Rate FLOAT/DECIMAL
 - Bank_Account_Name VARCHAR
 - Default_Payment_Option BOOL
+- Original_Balance DECIMAL(10,2)
+- Original_Balance_Date DATETIME
 - Create_Date DATE
 - Status INT
 
@@ -56,6 +58,8 @@ A credit card associated with a budget account.
 - Interest_Rate FLOAT/DECIMAL
 - Credit_Card_Name VARCHAR
 - Default_Payment_Option BOOL
+- Original_Balance DECIMAL(10,2)
+- Original_Balance_Date DATETIME
 - Create_Date DATE
 - Status INT
 
